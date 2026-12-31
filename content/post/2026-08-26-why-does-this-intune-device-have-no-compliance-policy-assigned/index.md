@@ -1,7 +1,7 @@
 ---
 title: "Why Does This Intune Device Have No Compliance Policy Assigned"
 author: Sander Rozemuller
-description: "Microsoft is enforcing Multi Admin Approval on Graph API calls. That means your automation stops working. Here is how to check what you have and what to do about it."
+description: "Does my machine have a compliance policy at all having only the default compliance policy. This article describes how to find devices with no compliance policies assigned and why that is"
 url: "/why-does-this-intune-device-have-no-compliance-policy-assigned/"
 images:
   - "images/post/why-does-this-intune-device-have-no-compliance-policy-assigned/image.png"
